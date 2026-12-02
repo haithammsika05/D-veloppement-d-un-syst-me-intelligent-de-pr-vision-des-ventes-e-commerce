@@ -1,0 +1,7 @@
+model,frequency,status,n_predictions,error
+Seasonal_Naive,daily,success,94,
+Holt_Winters,daily,success,94,
+SARIMA,daily,success,94,
+Prophet,daily,success,94,
+Random_Forest,daily,success,94,
+XGBoost,daily,success,94,

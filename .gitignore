@@ -1,0 +1,34 @@
+# Environnement virtuel
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Données brutes volumineuses (conserver les dossiers)
+data/raw/*/*
+!data/raw/*/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Rapports générés
+reports/figures/*.png
+reports/figures/*.html
+reports/results/*.csv
+reports/results/*.json
+
+# Variables d'environnement et secrets
+.env
+kaggle.json
+
+# IDE
+.vscode/
+.idea/
